@@ -1,0 +1,42 @@
+schema: spec-driven
+githubCopilot:
+  cloudAgent: false
+
+context: |
+  Home Assistant runs as Docker Compose containers on Raspberry Pi OS (64-bit) on a Raspberry Pi 5 at home.
+  It is NOT Home Assistant OS: there is no Supervisor and no Apps (add-ons); companion services run as containers.
+  Phases: 1) headless on microSD, 2) migrate to NVMe SSD, 3) SmartiPi Touch Pro 3 touchscreen with a Chromium kiosk on the same Pi.
+  The repo is the source of truth for host setup, compose stack and HA YAML config; .storage/, the recorder DB, secrets.yaml and .env are never committed.
+  Host scripts are bash with set -euo pipefail, idempotent, and support --dry-run.
+  Git is not a backup: HA's built-in backups (stored off the Pi) protect .storage and integrations.
+
+# Project context (optional)
+# Add only constraints that should guide OpenSpec artifacts and workflows.
+# Include constraints an agent cannot infer by reading the code.
+# Keep general project documentation and discoverable codebase facts out.
+# Example:
+#   context: |
+#     Designs and tasks must cover Windows, macOS, and Linux
+#     Write all artifacts in Spanish
+
+# Per-artifact rules (optional)
+# Add custom rules for specific artifacts.
+# Example:
+#   rules:
+#     proposal:
+#       - Keep proposals under 500 words
+#       - Always state what is out of scope
+#     tasks:
+#       - Break tasks into chunks of max 2 hours
+
+# Per-operation guidance (optional)
+# Add advisory guidance for how apply and archive work should be conducted.
+# This is separate from artifact rules above.
+# Example:
+#   operations:
+#     apply:
+#       guidance:
+#         - Keep test summaries concise
+#     archive:
+#       guidance:
+#         - Summarize the archive outcome before finishing
