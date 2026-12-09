@@ -31,7 +31,7 @@
 ## 6. Documentation
 
 - [ ] 6.1 Write `README.md`: what this is, hardware, the first-time setup (flash, clone, bootstrap, env and secrets, deploy, onboarding), the day-to-day loop (edit or UI-edit, commit, deploy), enabling MQTT/Zigbee profiles, upgrading `HA_VERSION`, backups and the rebuild procedure, and the phase 2/3 roadmap. Verify that every command in it exists in the repo.
-- [ ] 6.2 Write `CLAUDE.md` with the required header: commands (`make check`/`lint`/`deploy`, single-file shellcheck, compose validation), the architecture (Container not HA OS, no Apps, config bind-mount and the UI-edit git flow, deploy guard order, what is ignored and why), and pointers to the project skills and OpenSpec. Verify that it doesn't duplicate the README and that its commands run.
+- [ ] 6.2 Update the existing `CLAUDE.md` (written during planning) by replacing its "Current state" note with the real commands (`make check`/`lint`/`deploy`, single-file shellcheck, compose validation), the architecture (Container not HA OS, no Apps, config bind-mount and the UI-edit git flow, deploy guard order, what is ignored and why), and pointers to the project skills and OpenSpec. Verify that it doesn't duplicate the README and that its commands run.
 
 ## 7. Integration check
 
